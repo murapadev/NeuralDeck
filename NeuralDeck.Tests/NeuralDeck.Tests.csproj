@@ -13,7 +13,17 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="xunit.v3" Version="4.0.2" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <!-- Transitive deps via xunit.v3; pinned explicitly so they can never resolve
+         back below the current floor. xunit.v3 4.0.4 requires Microsoft.Testing.*
+         2.5.3, which is also the latest published — the pin keeps it there even if
+         a future xunit release lowers the floor. The four Microsoft.Testing.*
+         packages move as one set — mixing versions leaves the runner and its
+         extensions on different ones. -->
+    <PackageReference Include="Microsoft.Testing.Platform" Version="2.5.3" />
+    <PackageReference Include="Microsoft.Testing.Platform.MSBuild" Version="2.5.3" />
+    <PackageReference Include="Microsoft.Testing.Extensions.Telemetry" Version="2.5.3" />
+    <PackageReference Include="Microsoft.Testing.Extensions.TrxReport.Abstractions" Version="2.5.3" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../NeuralDeck.csproj" />

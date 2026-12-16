@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"/></a>
   <img src="https://img.shields.io/badge/.NET-10-512BD4" alt=".NET 10"/>
-  <img src="https://img.shields.io/badge/Avalonia-12.1-blue" alt="Avalonia UI"/>
+  <img src="https://img.shields.io/badge/Avalonia-12.2-blue" alt="Avalonia UI"/>
   <img src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey" alt="Platforms"/>
   <img src="https://img.shields.io/badge/status-stable-green" alt="Status"/>
 </p>
@@ -80,7 +80,7 @@ Los perfiles de navegador de cada proveedor están en `~/.local/share/NeuralDeck
 
 ## Stack
 
-- [.NET 10](https://dotnet.microsoft.com/) + [Avalonia UI 12.1](https://avaloniaui.net/)
+- [.NET 10](https://dotnet.microsoft.com/) + [Avalonia UI 12.2](https://avaloniaui.net/)
 - Avalonia.Controls.WebView 12.1 — WebKitGTK en Linux, WebView2 en Windows, WKWebView en macOS
 - [CommunityToolkit.Mvvm](https://github.com/CommunityToolkit/dotnet) — MVVM source generators
 - [SharpHook 8](https://github.com/TolikPylypchuk/SharpHook) — atajos globales (en Linux, X11/XWayland)
